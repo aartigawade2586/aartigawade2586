@@ -84,7 +84,7 @@ I actively contribute to open-source projects, focusing on code quality, problem
 ## 🤝 Connect With Me
 
 - GitHub: [@aartigawade2586](https://github.com/aartigawade2586)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn: www.linkedin.com/in/aarti-gawade-48b28b387
 
 ---
 
