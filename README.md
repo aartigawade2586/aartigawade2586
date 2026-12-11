@@ -73,13 +73,7 @@ I actively contribute to open-source projects, focusing on code quality, problem
 
 ---
 
-## 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aartigawade2586&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aartigawade2586&layout=compact&theme=tokyonight)
-
----
 
 ## 🤝 Connect With Me
 
