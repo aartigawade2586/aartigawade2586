@@ -49,6 +49,7 @@ I actively contribute to open-source projects, focusing on code quality, problem
 - Added unit tests covering normalization rules and edge cases.
 - Improved consistency in model alias identification.
 - Testing: 17 tests passed; Ruff, Mypy, and Bandit passed.
+- [View Pull Request #235](https://github.com/OpenAgentHQ/modeldock/pull/235)
 - Technologies: Python, Pytest, Mypy, Ruff, Bandit, Git.
 
 
