@@ -43,6 +43,17 @@ I actively contribute to open-source projects, focusing on code quality, problem
 
 **1. [ModelDock – OpenAgentHQ](https://github.com/OpenAgentHQ/modeldock)**
 
+-Contribution: Implemented Model Alias Normalization.
+-Added normalize_alias() to ensure consistent model alias matching.
+-Implemented lowercase normalization and removal of hyphens, underscores, and whitespace.
+-Added unit tests covering normalization rules and edge cases.
+-Improved consistency in model alias identification.
+-Testing: 17 tests passed; Ruff, Mypy, and Bandit passed.
+-Technologies: Python, Pytest, Mypy, Ruff, Bandit, Git.
+
+
+**2. [ModelDock – OpenAgentHQ](https://github.com/OpenAgentHQ/modeldock)**
+
 - Contribution: Made Domain Entities Immutable.
 - Implemented immutability across Pydantic domain models.
 - Replaced mutable collections with immutable tuples.
